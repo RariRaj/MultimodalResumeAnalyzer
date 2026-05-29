@@ -1,0 +1,9 @@
+streamlit
+tensorflow
+scikit-learn
+numpy
+pandas
+nltk
+pdfplumber
+google-generativeai
+python-dotenv
