@@ -58,7 +58,7 @@ def setup_gemini():
         return None
 
     genai.configure(api_key=api_key)
-    return genai.GenerativeModel("gemini-2.0-flash")
+    return genai.GenerativeModel("gemini-2.5-flash")
 
 
 # ══════════════════════════════════════════════════════════════
