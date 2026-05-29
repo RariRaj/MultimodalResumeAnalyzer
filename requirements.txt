@@ -6,4 +6,3 @@ pandas
 nltk
 pdfplumber
 google-generativeai
-python-dotenv
